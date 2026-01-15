@@ -1,0 +1,16 @@
+{
+  "name": "temp-wiki-docs",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "init": "docsify init ./docs",
+    "serve": "docsify serve docs --port 3000"
+  },
+  "dependencies": {
+    "docsify-cli": "^4.4.4"
+  }
+}
